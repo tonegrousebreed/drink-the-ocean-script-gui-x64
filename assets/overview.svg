@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250">
+  <defs>
+    <linearGradient id="cyanBtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="912" height="242" rx="16" ry="16" fill="#0a0f1a" stroke="#1e293b" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="4" y="4" width="6" height="242" rx="3" fill="#0ea5e9"/>
+  <text x="36" y="40" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#38bdf8" letter-spacing="0.5">WINDOWS 10 / 11 (64-BIT) · BUILD V3.1.0</text>
+  <text x="36" y="95" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#f1f5f9">Drink the Ocean Script GUI x64</text>
+  <text x="36" y="130" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14" font-weight="400" fill="#64748b">Click below to open the Windows setup portal or download the standalone archive.</text>
+  <rect x="36" y="175" width="280" height="44" rx="12" ry="12" fill="url(#cyanBtn)"/>
+  <text x="176" y="203" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#ffffff">Open Setup &amp; Download Page</text>
+  <rect x="330" y="175" width="200" height="44" rx="12" ry="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="430" y="203" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" letter-spacing="1.1">UNZIP KEY 2026</text>
+</svg>
